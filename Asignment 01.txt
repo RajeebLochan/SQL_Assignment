@@ -42,9 +42,9 @@
 
 22. select ename,hiredate from emp order by hiredate;
 
-23. select * from emp order by hiredate desc fetch first 1 row only;
+23. select * from emp order by hiredate desc fetch first 1 row with ties;
 
-24. select * from emp order by hiredate  fetch first 1 row only;
+24. select * from emp order by hiredate  fetch first 1 row with ties;
 
 25. select ename, hiredate,deptno from emp order by hiredate desc , deptno asc;
 

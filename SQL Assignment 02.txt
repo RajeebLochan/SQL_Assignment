@@ -362,7 +362,7 @@ group by
     year
 order by
     2 desc
-fetch first 1 row only;
+fetch first 1 row with ties;
 
 
 --12. Which year had less cars made?
@@ -370,7 +370,7 @@ select year, count(*)
 from car_details c
 group by year
 order by 2
-fetch first 1 row only;
+fetch first 1 row with ties;
 
 
 --13. Min, Max and Average of below attributes around the year(s):
